@@ -1,0 +1,15 @@
+services:
+  editorial-platform:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: plataforma_editorial_ia
+    ports:
+      - "8501:8501"
+    # 🎯 AQUI É ONDE O .ENV É UTILIZADO:
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+      - ./faiss_index_poc:/app/faiss_index_poc

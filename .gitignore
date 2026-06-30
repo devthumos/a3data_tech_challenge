@@ -1,0 +1,6 @@
+.env
+*.log
+test_rag.py
+informacoes.md
+./logs/*
+.venv/*
